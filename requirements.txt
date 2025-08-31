@@ -1,0 +1,19 @@
+# Core AI libraries
+torch==2.4.0                 # CPU-only PyTorch
+torchvision==0.19.0           # Image utilities
+torchaudio==2.4.0             # Audio, optional if needed
+
+diffusers==0.30.2             # Stable Diffusion pipeline
+transformers==4.44.2          # Text encoder for SD
+accelerate==0.34.2            # For optimized CPU inference
+safetensors==0.4.5            # Faster model loading
+
+# Image processing
+Pillow==11.3.0                # For saving/loading images
+
+# Backend
+Flask==3.0.3                  # API server for frontend
+
+# Utilities
+numpy==1.26.4                  # Needed for SD & image processing
+tqdm==4.67.1                  # Progress bars (optional)

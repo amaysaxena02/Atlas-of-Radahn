@@ -1,0 +1,116 @@
+/* -----------------------------
+   Reset & Body
+----------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cinzel', serif;
+}
+
+body {
+    background-color: #0c0c0c;
+    color: #f5f5f5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+    /* Full-page background image */
+    background-image: url('./assets/images/bg.jpg');
+    background-size: cover;        /* Cover entire viewport */
+    background-position: center;   /* Center the image */
+    background-repeat: no-repeat;  /* No tiling */
+}
+
+/* -----------------------------
+   Header
+----------------------------- */
+header {
+    text-align: center;
+    padding: 50px 20px;
+   
+}
+
+header h1 {
+    font-size: 3em;
+    color: #f0c674;                /* Golden color, no purple */
+    text-shadow: 2px 2px 5px #000; /* Subtle shadow */
+}
+
+header p {
+    font-size: 1.2em;
+    color: #ccc;
+    margin-top: 10px;
+}
+
+/* -----------------------------
+   Main
+----------------------------- */
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 20px;
+}
+
+/* Cards */
+.card {
+    background: rgba(20, 20, 20, 0.65); /* Slightly transparent card */
+    border: 2px solid #444;             /* Dark grey border */
+    padding: 20px;
+    margin: 20px 0;
+    width: 90%;
+    max-width: 600px;
+    border-radius: 12px;
+}
+
+/* Input & Button */
+input[type="text"] {
+    width: 70%;
+    padding: 12px;
+    border: 2px solid #444;   /* Dark grey border */
+    border-radius: 8px;
+    background: #0d0d0d;
+    color: #f5f5f5;
+}
+
+input[type="text"]::placeholder {
+    color: #aaa;
+}
+
+button.btn {
+    padding: 12px 20px;
+    margin-left: 10px;
+    background: #dbb56b; /* Neutral grey button */
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button.btn:hover {
+    background: #555; /* Darker grey on hover */
+}
+
+/* Map image */
+#mapContainer img {
+    display: block;
+    margin: 20px auto 0 auto;
+    max-width: 100%;
+    border: 2px solid #444; /* Dark grey border */
+    border-radius: 8px;
+}
+
+/* -----------------------------
+   Footer
+----------------------------- */
+footer {
+    text-align: center;
+    padding: 20px 10px;
+    background: rgba(0, 0, 0, 0.6);
+    border-top: 2px solid #444;
+    font-size: 0.9em;
+    color: #ccc;
+}

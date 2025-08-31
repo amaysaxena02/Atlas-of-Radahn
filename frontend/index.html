@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atlas of Radahn</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Atlas of Radahn</h1>
+        <p>Create your fantasy maps with AI</p>
+    </header>
+
+    <main>
+        <div class="card">
+            <form id="promptForm">
+                <input type="text" name="prompt" placeholder="Enter map description..." required />
+                <button class="btn" type="submit">Generate Map</button>
+            </form>
+        </div>
+
+        <div class="card" id="mapContainer">
+            <h2>Generated Map</h2>
+            <img id="result" src="./assets/images/placeholder.png" alt="Map will appear here" class="map" />
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2025 Atlas of Radahn. All mystical rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
